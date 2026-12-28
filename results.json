@@ -1,0 +1,55 @@
+{
+  "seeds": 20,
+  "planted": {
+    "Recycle winners": {
+      "n": 4.0,
+      "found": 0.8,
+      "train": 7.5,
+      "test": 7.19
+    },
+    "Recycle + orthogonalize": {
+      "n": 4.0,
+      "found": 1.5,
+      "train": 8.62,
+      "test": 8.11
+    },
+    "Idea directions": {
+      "n": 4.0,
+      "found": 2.0,
+      "train": 9.97,
+      "test": 9.44
+    },
+    "Idea directions + orthogonalize": {
+      "n": 4.0,
+      "found": 2.75,
+      "train": 10.45,
+      "test": 9.82
+    }
+  },
+  "noise only": {
+    "Recycle winners": {
+      "n": 3.7,
+      "found": 0.0,
+      "train": 1.66,
+      "test": 0.2
+    },
+    "Recycle + orthogonalize": {
+      "n": 2.5,
+      "found": 0.0,
+      "train": 1.81,
+      "test": 0.23
+    },
+    "Idea directions": {
+      "n": 3.8,
+      "found": 0.0,
+      "train": 2.14,
+      "test": 0.05
+    },
+    "Idea directions + orthogonalize": {
+      "n": 3.65,
+      "found": 0.0,
+      "train": 2.21,
+      "test": 0.03
+    }
+  }
+}
